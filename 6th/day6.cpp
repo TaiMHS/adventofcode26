@@ -119,7 +119,7 @@ int partone(std::unordered_map<int, std::unordered_map<int, int>>& corner_dist) 
         }
     }
 
-    // std::cout << center << "\n";
+    std::cout << center;
     // std::cout << corners.size() << "\n";
     // for (int c : corners)
     //     std::cout << c << ": "<< corner_dist[455][c] << "\n"; 
@@ -222,7 +222,7 @@ int parttwo(std::unordered_map<int, std::unordered_map<int, int>> corner_dist) {
 int main() {
     std::unordered_map<int, std::unordered_map<int, int>> corner_dist;
     partone(corner_dist);
-    // std::cout << '\n';
+    std::cout << '\n';
     parttwo(corner_dist);
     return 0;
 }
